@@ -12,6 +12,13 @@ id_genre
 genre_name
 
 ### Autor:
+id_autor
+
+
+### Role:
+id_role
+role_name
+
 
 ### Order:
 id_order
