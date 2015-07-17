@@ -1,4 +1,1 @@
-Book:
-id, genres, autors,
-Autor:
-id, nameAutor
+List pages
