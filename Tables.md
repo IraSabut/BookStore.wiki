@@ -1,4 +1,4 @@
-# Book:
+### Book:
 id_book
 book_name
 autor
@@ -7,13 +7,13 @@ year
 price
 newOrNotNew
 
-# Genre:
+### Genre:
 id_genre
 genre_name
 
-# Autor:
+### Autor:
 
-# Order:
+### Order:
 id_order
 customer
 book
@@ -21,11 +21,11 @@ book_count
 order_price
 payment_type
 
-# Payment_type:
+### Payment_type:
 id_payment_type
 type
 
-# Customer:
+### Customer:
 id_customer
 FIO
 phone
