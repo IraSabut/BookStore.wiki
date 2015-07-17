@@ -6,6 +6,9 @@ ISBN
 year
 price
 newOrNotNew
+rating
+recall
+
 
 ### Genre:
 id_genre
