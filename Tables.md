@@ -1,0 +1,34 @@
+# Book:
+id_book
+book_name
+autor
+ISBN
+year
+price
+newOrNotNew
+
+# Genre:
+id_genre
+genre_name
+
+# Autor:
+
+# Order:
+id_order
+customer
+book
+book_count
+order_price
+payment_type
+
+# Payment_type:
+id_payment_type
+type
+
+# Customer:
+id_customer
+FIO
+phone
+e-mail
+adres
+
