@@ -6,6 +6,4 @@
 
 ### Контроллеры
 
-
 [Diagrams](https://github.com/IraSabut/BookStore/wiki/Diagrams)
-### Диаграммы
