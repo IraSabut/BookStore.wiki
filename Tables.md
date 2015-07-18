@@ -29,6 +29,7 @@ customer
 book
 book_count
 order_price
+date_sale
 payment_type
 
 ### Payment_type:
